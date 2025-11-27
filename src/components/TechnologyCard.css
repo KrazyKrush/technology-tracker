@@ -1,0 +1,59 @@
+.technology-card {
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 15px 0;
+    transition: all 0.3s ease;
+}
+
+.technology-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.technology-card.completed {
+    border-color: #4caf50;
+    background-color: #e8f5e9;
+}
+
+.technology-card.in-progress {
+    border-color: #ff9800;
+    background-color: #fff3e0;
+}
+
+.technology-card.not-started {
+    border-color: #f44336;
+    background-color: #ffebee;
+}
+
+.technology-card h3 {
+    margin: 0 0 10px 0;
+    color: #333;
+}
+
+.technology-card p {
+    margin: 0 0 15px 0;
+    color: #666;
+}
+
+.status-indicator {
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 15px;
+    display: inline-block;
+}
+
+.completed .status-indicator {
+    background-color: #4caf50;
+    color: white;
+}
+
+.in-progress .status-indicator {
+    background-color: #ff9800;
+    color: white;
+}
+
+.not-started .status-indicator {
+    background-color: #f44336;
+    color: white;
+}
